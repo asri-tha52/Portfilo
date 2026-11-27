@@ -51,11 +51,11 @@ export const Navbar: React.FC = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         scrolled
-          ? 'py-3 bg-white/85 dark:bg-[#090b14]/85 backdrop-blur-xl border-b border-slate-200/90 dark:border-white/10 shadow-lg shadow-slate-900/5 dark:shadow-black/20'
-          : 'py-5 bg-transparent'
+          ? 'py-2.5 bg-white/85 dark:bg-[#090b14]/85 backdrop-blur-xl border-b border-slate-200/90 dark:border-white/10 shadow-lg shadow-slate-900/5 dark:shadow-black/20'
+          : 'py-3.5 bg-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Brand Logo & Status */}
           <a
@@ -64,11 +64,11 @@ export const Navbar: React.FC = () => {
               e.preventDefault();
               scrollTo('#home');
             }}
-            className="flex items-center gap-3 group"
+            className="flex items-center gap-2.5 group"
           >
-            <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white font-heading font-extrabold text-lg shadow-[0_0_15px_rgba(59,130,246,0.4)] group-hover:scale-105 transition-transform duration-300">
+            <div className="relative flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white font-heading font-extrabold text-base shadow-[0_0_15px_rgba(59,130,246,0.4)] group-hover:scale-105 transition-transform duration-300">
               AM
-              <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-emerald-500 border-2 border-white dark:border-[#090b14] animate-pulse" />
+              <span className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-emerald-500 border-2 border-white dark:border-[#090b14] animate-pulse" />
             </div>
             <div className="flex flex-col text-left">
               <span className="font-heading font-bold text-sm tracking-tight text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">

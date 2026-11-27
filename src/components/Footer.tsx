@@ -6,9 +6,11 @@ import {
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, LeetCodeIcon, CodeChefIcon } from './SocialIcons';
 
+const CURRENT_YEAR = new Date().getFullYear();
+
 export const Footer: React.FC = () => {
   const { personal, socials } = PORTFOLIO_DATA;
-  const currentYear = new Date().getFullYear();
+  const currentYear = CURRENT_YEAR;
 
   const [showBackToTop, setShowBackToTop] = useState(false);
 
@@ -36,9 +38,9 @@ export const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="relative pt-16 pb-12 bg-slate-100 dark:bg-[#060810] border-t border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300 transition-colors">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-200 dark:border-white/10">
+    <footer className="relative pt-12 pb-8 bg-slate-100 dark:bg-[#060810] border-t border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300 transition-colors">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-slate-200 dark:border-white/10">
           {/* Identity Column */}
           <div className="md:col-span-6 space-y-4 text-left">
             <div className="flex items-center gap-3">

@@ -65,7 +65,24 @@ export interface LeadershipItem {
   achievements: string[];
 }
 
+/**
+ * ==============================================================================
+ * ASRITHA MOYYA — CENTRALIZED PORTFOLIO CONFIGURATION
+ * ==============================================================================
+ * Edit this single file to update personal information, bio, social URLs,
+ * skills, projects, internships, education, certifications, or leadership roles.
+ * Replace `public/asritha-moyya.jpg` or `public/Asritha_Moyya_Resume.pdf` to
+ * update the portrait or resume PDF without changing any component code.
+ */
+const env = import.meta.env;
+const contactEmail = env.VITE_CONTACT_EMAIL || "asrithamoyya1@gmail.com";
+
 export const PORTFOLIO_DATA = {
+  contactConfig: {
+    endpoint: env.VITE_CONTACT_ENDPOINT || "",
+    siteUrl: env.VITE_SITE_URL || "",
+  },
+
   personal: {
     name: "Asritha Moyya",
     initials: "AM",
@@ -74,7 +91,7 @@ export const PORTFOLIO_DATA = {
     headline: "Engineering Intelligence. Building What's Next.",
     subheadline: "AI & Backend Software Engineer",
     location: "Rajam, Andhra Pradesh, India",
-    email: "asrithamoyya1@gmail.com",
+    email: contactEmail,
     phone: "9581512564",
     photoUrl: "/asritha-moyya.jpg",
     resumeUrl: "/Asritha_Moyya_Resume.pdf",
@@ -87,11 +104,11 @@ export const PORTFOLIO_DATA = {
   },
 
   socials: {
-    github: "https://github.com/asri-tha52",
-    linkedin: "https://www.linkedin.com/in/asritha-moyya-004b62323/",
-    leetcode: "https://leetcode.com/u/asritha_16/",
-    codechef: "https://www.codechef.com/users/cs23341a05g6",
-    email: "mailto:asrithamoyya1@gmail.com",
+    github: env.VITE_GITHUB_URL || "https://github.com/asri-tha52",
+    linkedin: env.VITE_LINKEDIN_URL || "https://www.linkedin.com/in/asritha-moyya-004b62323/",
+    leetcode: env.VITE_LEETCODE_URL || "https://leetcode.com/u/asritha_16/",
+    codechef: env.VITE_CODECHEF_URL || "https://www.codechef.com/users/cs23341a05g6",
+    email: `mailto:${contactEmail}`,
     phone: "tel:9581512564",
   },
 

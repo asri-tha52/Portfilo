@@ -21,7 +21,7 @@ export const Projects: React.FC = () => {
   const renderProjectVisual = (project: Project) => {
     if (project.id === 'ai-cv-search-engine') {
       return (
-        <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#080b15] border border-blue-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-blue-400 transition-colors text-left">
+        <div className="w-full h-48 sm:h-52 rounded-2xl bg-slate-900 dark:bg-[#080b15] border border-blue-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-blue-400 transition-colors text-left">
           <div className="flex items-center justify-between pb-2 border-b border-white/10">
             <div className="flex items-center gap-1.5">
               <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
@@ -69,7 +69,7 @@ export const Projects: React.FC = () => {
 
     if (project.id === 'reachinbox-email-scheduler') {
       return (
-        <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#090b14] border border-purple-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-purple-400 transition-colors text-left">
+        <div className="w-full h-48 sm:h-52 rounded-2xl bg-slate-900 dark:bg-[#090b14] border border-purple-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-purple-400 transition-colors text-left">
           <div className="flex items-center justify-between pb-2 border-b border-white/10">
             <div className="flex items-center gap-1.5">
               <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
@@ -110,7 +110,7 @@ export const Projects: React.FC = () => {
 
     if (project.id === 'live-location-tracker-pro') {
       return (
-        <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#0c0d16] border border-amber-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-amber-400 transition-colors text-left">
+        <div className="w-full h-48 sm:h-52 rounded-2xl bg-slate-900 dark:bg-[#0c0d16] border border-amber-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-amber-400 transition-colors text-left">
           <div className="flex items-center justify-between pb-2 border-b border-white/10">
             <div className="flex items-center gap-1.5">
               <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
@@ -149,7 +149,7 @@ export const Projects: React.FC = () => {
 
     if (project.id === 'medical-plant-detection') {
       return (
-        <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#07130f] border border-emerald-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-emerald-400 transition-colors text-left">
+        <div className="w-full h-48 sm:h-52 rounded-2xl bg-slate-900 dark:bg-[#07130f] border border-emerald-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-emerald-400 transition-colors text-left">
           <div className="flex items-center justify-between pb-2 border-b border-white/10">
             <div className="flex items-center gap-1.5">
               <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
@@ -184,7 +184,7 @@ export const Projects: React.FC = () => {
 
     // AyurSathi AI
     return (
-      <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#061014] border border-cyan-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-cyan-400 transition-colors text-left">
+      <div className="w-full h-48 sm:h-52 rounded-2xl bg-slate-900 dark:bg-[#061014] border border-cyan-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-cyan-400 transition-colors text-left">
         <div className="flex items-center justify-between pb-2 border-b border-white/10">
           <div className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
@@ -214,50 +214,50 @@ export const Projects: React.FC = () => {
   };
 
   return (
-    <section id="projects" className="py-24 relative overflow-hidden">
+    <section id="projects" className="py-14 sm:py-16 relative overflow-hidden">
       {/* Background glow */}
-      <div className="absolute top-1/2 left-1/4 w-96 h-96 bg-blue-500/10 dark:bg-blue-600/10 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/4 w-80 h-80 bg-blue-500/10 dark:bg-blue-600/10 rounded-full blur-[140px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
-        <div className="flex flex-col items-center text-center mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 dark:bg-white/5 border border-blue-200 dark:border-blue-500/30 text-blue-700 dark:text-blue-400 text-xs font-mono mb-4 shadow-sm">
+        <div className="flex flex-col items-center text-center mb-10">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-white/5 border border-blue-200 dark:border-blue-500/30 text-blue-700 dark:text-blue-400 text-[11px] font-mono mb-3 shadow-sm">
             <FolderGit2 className="w-3.5 h-3.5" />
             <span>PRODUCTION & APPLIED SYSTEMS</span>
           </div>
-          <h2 className="font-heading text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">
+          <h2 className="font-heading text-2xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-3">
             Featured Engineering Projects.
           </h2>
-          <p className="max-w-2xl text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          <p className="max-w-2xl text-slate-600 dark:text-slate-300 text-xs sm:text-sm">
             Architected and delivered end-to-end applications demonstrating AI-powered semantic search, asynchronous distributed queues, computer vision, and real-time WebSocket systems.
           </p>
         </div>
 
         {/* Project Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project, idx) => (
             <div
               key={project.id}
-              className="p-6 rounded-3xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-white/10 shadow-lg shadow-slate-900/5 dark:shadow-none flex flex-col justify-between group transition-all duration-300 hover:border-blue-400/50 text-left"
+              className="p-5 rounded-3xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-white/10 shadow-lg shadow-slate-900/5 dark:shadow-none flex flex-col justify-between group transition-all duration-300 hover:border-blue-400/50 text-left"
             >
               <div>
                 {/* Visual Screenshot / Live UI Preview Mockup */}
-                <div className="mb-6 relative">
+                <div className="mb-4 relative">
                   {renderProjectVisual(project)}
-                  <span className="absolute top-3 right-3 px-2 py-0.5 rounded-full bg-slate-950/80 backdrop-blur-md text-[10px] font-mono text-white border border-white/20">
+                  <span className="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-slate-950/80 backdrop-blur-md text-[10px] font-mono text-white border border-white/20">
                     PROJECT 0{idx + 1}
                   </span>
                 </div>
 
                 {/* Duration & Status Badge */}
-                <div className="flex items-center justify-between gap-2 text-xs font-mono text-slate-500 dark:text-slate-400 mb-2">
+                <div className="flex items-center justify-between gap-2 text-[11px] font-mono text-slate-500 dark:text-slate-400 mb-2">
                   <div className="flex items-center gap-1.5">
                     <Calendar className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
                     <span>{project.duration}</span>
                   </div>
                   {project.statusBadge && (
                     <span
-                      className={`px-2 py-0.5 rounded text-[10px] font-bold ${
+                      className={`px-2 py-0.5 rounded text-[9px] font-bold ${
                         project.inProgress
                           ? 'bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-500/30'
                           : 'bg-emerald-100 dark:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-500/30'
@@ -269,21 +269,21 @@ export const Projects: React.FC = () => {
                 </div>
 
                 {/* Project Title */}
-                <h3 className="font-heading text-xl font-bold text-slate-900 dark:text-white mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                <h3 className="font-heading text-lg font-bold text-slate-900 dark:text-white mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
                   {project.title}
                 </h3>
 
                 {/* Description */}
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5">
+                <p className="text-xs sm:text-[13px] text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
                   {project.description}
                 </p>
 
                 {/* Tags */}
-                <div className="flex flex-wrap gap-1.5 mb-6">
+                <div className="flex flex-wrap gap-1.5 mb-5">
                   {project.tags.map((tag, tIdx) => (
                     <span
                       key={tIdx}
-                      className="px-2.5 py-1 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-white/10 font-medium"
+                      className="px-2 py-0.5 rounded-md text-[10px] font-mono bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-white/10 font-medium"
                     >
                       {tag}
                     </span>
@@ -292,10 +292,10 @@ export const Projects: React.FC = () => {
               </div>
 
               {/* Action Buttons */}
-              <div className="pt-4 border-t border-slate-200 dark:border-white/10 flex flex-col gap-2.5">
+              <div className="pt-3.5 border-t border-slate-200 dark:border-white/10 flex flex-col gap-2">
                 <button
                   onClick={() => setSelectedProject(project)}
-                  className="w-full inline-flex items-center justify-center gap-2 py-2.5 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-500 shadow-md transition-all hover:scale-[1.02]"
+                  className="w-full inline-flex items-center justify-center gap-2 py-2 rounded-xl text-xs font-bold text-white bg-blue-600 hover:bg-blue-500 shadow-md transition-all hover:scale-[1.02]"
                 >
                   <span>View Project Details</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -306,7 +306,7 @@ export const Projects: React.FC = () => {
                     href={project.liveDemoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-1.5 py-2 rounded-xl text-xs font-semibold text-slate-800 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10 border border-slate-200 dark:border-white/10 transition-all"
+                    className="inline-flex items-center justify-center gap-1.5 py-1.5 rounded-xl text-xs font-semibold text-slate-800 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10 border border-slate-200 dark:border-white/10 transition-all"
                   >
                     <ExternalLink className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
                     <span>{project.inProgress ? 'GitHub (In Dev)' : 'Live Demo'}</span>
@@ -316,7 +316,7 @@ export const Projects: React.FC = () => {
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-1.5 py-2 rounded-xl text-xs font-semibold text-slate-800 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10 border border-slate-200 dark:border-white/10 transition-all"
+                    className="inline-flex items-center justify-center gap-1.5 py-1.5 rounded-xl text-xs font-semibold text-slate-800 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10 border border-slate-200 dark:border-white/10 transition-all"
                   >
                     <GithubIcon className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
                     <span>Source</span>

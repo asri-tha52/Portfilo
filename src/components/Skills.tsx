@@ -37,34 +37,34 @@ export const Skills: React.FC = () => {
       : skillsCategories.filter((cat) => cat.id === activeCategory);
 
   return (
-    <section id="skills" className="py-24 relative overflow-hidden">
+    <section id="skills" className="py-14 sm:py-16 relative overflow-hidden">
       {/* Background glow */}
-      <div className="absolute top-1/3 right-0 w-96 h-96 bg-purple-500/10 dark:bg-purple-600/10 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/3 right-0 w-80 h-80 bg-purple-500/10 dark:bg-purple-600/10 rounded-full blur-[140px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
-        <div className="flex flex-col items-center text-center mb-12">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-50 dark:bg-white/5 border border-purple-200 dark:border-purple-500/30 text-purple-700 dark:text-purple-400 text-xs font-mono mb-4 shadow-sm">
+        <div className="flex flex-col items-center text-center mb-8">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-50 dark:bg-white/5 border border-purple-200 dark:border-purple-500/30 text-purple-700 dark:text-purple-400 text-[11px] font-mono mb-3 shadow-sm">
             <Layers className="w-3.5 h-3.5" />
             <span>TECHNICAL ARSENAL</span>
           </div>
-          <h2 className="font-heading text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">
+          <h2 className="font-heading text-2xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-3">
             Engineering Skillset.
           </h2>
-          <p className="max-w-2xl text-slate-600 dark:text-slate-300 text-sm sm:text-base">
+          <p className="max-w-2xl text-slate-600 dark:text-slate-300 text-xs sm:text-sm">
             Verified technical competencies across AI architecture, asynchronous backend systems, databases, and modern developer tooling.
           </p>
         </div>
 
         {/* Filter Navigation Tabs */}
-        <div className="flex flex-wrap items-center justify-center gap-2 mb-12">
+        <div className="flex flex-wrap items-center justify-center gap-2 mb-8">
           {filterTabs.map((tab) => {
             const isActive = activeCategory === tab.id;
             return (
               <button
                 key={tab.id}
                 onClick={() => setActiveCategory(tab.id)}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-300 ${
+                className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all duration-300 ${
                   isActive
                     ? 'bg-blue-600 text-white shadow-md shadow-blue-500/20 scale-105'
                     : 'bg-white dark:bg-slate-900/60 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-white/10 hover:bg-slate-50 dark:hover:bg-slate-800'
@@ -77,39 +77,39 @@ export const Skills: React.FC = () => {
         </div>
 
         {/* Bento Grid of Categories */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-start">
           {displayedCategories.map((category) => (
             <div
               key={category.id}
-              className="p-8 rounded-3xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-white/10 shadow-lg shadow-slate-900/5 dark:shadow-none relative overflow-hidden transition-all duration-300 group hover:border-blue-400/50"
+              className="p-6 rounded-3xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-white/10 shadow-lg shadow-slate-900/5 dark:shadow-none relative overflow-hidden transition-all duration-300 group hover:border-blue-400/50"
             >
               {/* Category Header */}
-              <div className="flex items-center justify-between mb-4">
+              <div className="flex items-center justify-between mb-3">
                 <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200/90 dark:border-white/10 shadow-sm">
+                  <div className="p-2 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200/90 dark:border-white/10 shadow-sm">
                     {categoryIcons[category.id] || <Sparkles className="w-5 h-5 text-blue-600" />}
                   </div>
                   <div>
-                    <h3 className="font-heading text-xl font-bold text-slate-900 dark:text-white">
+                    <h3 className="font-heading text-lg font-bold text-slate-900 dark:text-white">
                       {category.title}
                     </h3>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                    <p className="text-[11px] text-slate-500 dark:text-slate-400">
                       {category.skills.length} core proficiencies
                     </p>
                   </div>
                 </div>
               </div>
 
-              <p className="text-xs text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+              <p className="text-xs text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
                 {category.description}
               </p>
 
               {/* Skills Interactive Badges */}
-              <div className="flex flex-wrap gap-2.5">
+              <div className="flex flex-wrap gap-2">
                 {category.skills.map((skill, sIdx) => (
                   <div
                     key={sIdx}
-                    className={`group/skill relative flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold transition-all duration-300 ${
+                    className={`group/skill relative flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-[11px] font-semibold transition-all duration-300 ${
                       skill.highlight
                         ? 'bg-blue-50 dark:bg-blue-500/15 border border-blue-200 dark:border-blue-500/40 text-blue-800 dark:text-blue-200 hover:border-blue-400 shadow-sm'
                         : 'bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:border-slate-300 hover:bg-slate-100'
