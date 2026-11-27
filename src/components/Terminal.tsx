@@ -185,12 +185,15 @@ export const Terminal: React.FC = () => {
 
       case 'leadership':
         output = (
-          <div className="text-xs text-slate-300 space-y-1">
-            <p className="text-emerald-400 font-bold">
-              {PORTFOLIO_DATA.leadership.title} — {PORTFOLIO_DATA.leadership.organization}
-            </p>
-            <p className="text-slate-400">{PORTFOLIO_DATA.leadership.duration}</p>
-            <p>"{PORTFOLIO_DATA.leadership.description}"</p>
+          <div className="text-xs text-slate-300 space-y-2.5">
+            {PORTFOLIO_DATA.leaderships.map((lead, idx) => (
+              <div key={idx} className="p-2 rounded bg-white/5 space-y-0.5">
+                <p className="text-emerald-400 font-bold">
+                  {lead.title} — {lead.organization} <span className="text-slate-400 text-[10px]">({lead.duration})</span>
+                </p>
+                <p className="text-slate-300 text-[11px]">"{lead.description}"</p>
+              </div>
+            ))}
           </div>
         );
         break;

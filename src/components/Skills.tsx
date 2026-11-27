@@ -7,6 +7,7 @@ import {
   Database,
   Layers,
   Sparkles,
+  Palette,
 } from 'lucide-react';
 
 export const Skills: React.FC = () => {
@@ -17,14 +18,16 @@ export const Skills: React.FC = () => {
     { id: 'all', label: 'All Capabilities' },
     { id: 'ai-genai', label: 'AI & GenAI' },
     { id: 'backend', label: 'Backend Engineering' },
+    { id: 'frontend', label: 'Frontend & UI' },
     { id: 'languages', label: 'Languages' },
-    { id: 'databases-tools', label: 'DBs & Infrastructure' },
+    { id: 'databases-tools', label: 'DBs, DevOps & Tools' },
   ];
 
   const categoryIcons: Record<string, React.ReactNode> = {
     languages: <Code className="w-5 h-5 text-blue-600 dark:text-blue-400" />,
     'ai-genai': <Cpu className="w-5 h-5 text-purple-600 dark:text-purple-400" />,
     backend: <Server className="w-5 h-5 text-sky-600 dark:text-cyan-400" />,
+    frontend: <Palette className="w-5 h-5 text-pink-600 dark:text-pink-400" />,
     'databases-tools': <Database className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
   };
 

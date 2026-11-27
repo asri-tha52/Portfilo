@@ -8,6 +8,8 @@ import {
   Calendar,
   ArrowUpRight,
   Search,
+  MapPin,
+  Leaf,
 } from 'lucide-react';
 import { GithubIcon } from './SocialIcons';
 
@@ -20,7 +22,6 @@ export const Projects: React.FC = () => {
     if (project.id === 'ai-cv-search-engine') {
       return (
         <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#080b15] border border-blue-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-blue-400 transition-colors text-left">
-          {/* Top Window Bar */}
           <div className="flex items-center justify-between pb-2 border-b border-white/10">
             <div className="flex items-center gap-1.5">
               <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
@@ -31,7 +32,6 @@ export const Projects: React.FC = () => {
             <span className="px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-300 text-[9px] font-bold">ONLINE</span>
           </div>
 
-          {/* Center: Search Query & Candidates */}
           <div className="space-y-2 py-2">
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-slate-200">
               <Search className="w-3.5 h-3.5 text-blue-400 shrink-0" />
@@ -56,7 +56,6 @@ export const Projects: React.FC = () => {
             </div>
           </div>
 
-          {/* Bottom RBAC Indicator */}
           <div className="flex items-center justify-between text-[10px] text-slate-300 pt-2 border-t border-white/10">
             <span className="text-purple-300 font-semibold">RBAC: Admin | Recruiter | Auditor</span>
             <span className="text-emerald-400 flex items-center gap-1">
@@ -71,7 +70,6 @@ export const Projects: React.FC = () => {
     if (project.id === 'reachinbox-email-scheduler') {
       return (
         <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#090b14] border border-purple-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-purple-400 transition-colors text-left">
-          {/* Top Window Bar */}
           <div className="flex items-center justify-between pb-2 border-b border-white/10">
             <div className="flex items-center gap-1.5">
               <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
@@ -82,29 +80,26 @@ export const Projects: React.FC = () => {
             <span className="px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 text-[9px] font-bold">CONCURRENCY x8</span>
           </div>
 
-          {/* Live Metrics Grid */}
           <div className="grid grid-cols-3 gap-2 py-2 text-center">
             <div className="p-2 rounded-xl bg-purple-950/60 border border-purple-500/30">
               <div className="text-lg font-bold text-white">45,210</div>
-              <div className="text-[9px] text-purple-300 uppercase">Processed</div>
+              <div className="text-[9px] text-purple-300 uppercase font-semibold">Processed</div>
             </div>
             <div className="p-2 rounded-xl bg-blue-950/60 border border-blue-500/30">
               <div className="text-lg font-bold text-cyan-400">99.98%</div>
-              <div className="text-[9px] text-blue-300 uppercase">Rate Limited OK</div>
+              <div className="text-[9px] text-blue-300 uppercase font-semibold">Rate Limited OK</div>
             </div>
             <div className="p-2 rounded-xl bg-emerald-950/60 border border-emerald-500/30">
               <div className="text-lg font-bold text-emerald-400">0 Fails</div>
-              <div className="text-[9px] text-emerald-300 uppercase">Auto-Rescheduled</div>
+              <div className="text-[9px] text-emerald-300 uppercase font-semibold">Auto-Rescheduled</div>
             </div>
           </div>
 
-          {/* Worker Pipeline logs */}
           <div className="px-3 py-1.5 rounded-lg bg-black/60 border border-white/10 text-[9px] text-slate-300 flex items-center justify-between">
             <span className="text-emerald-400 truncate">⚡ BullBoard Monitoring Active // Elasticsearch Log Sync</span>
             <span className="text-slate-400">Docker</span>
           </div>
 
-          {/* Bottom */}
           <div className="flex items-center justify-between text-[10px] text-slate-300 pt-2 border-t border-white/10">
             <span className="text-blue-300">Multi-Sender SMTP Pool</span>
             <span className="text-purple-300">Token-Bucket Rate Limiter</span>
@@ -113,10 +108,83 @@ export const Projects: React.FC = () => {
       );
     }
 
+    if (project.id === 'live-location-tracker-pro') {
+      return (
+        <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#0c0d16] border border-amber-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-amber-400 transition-colors text-left">
+          <div className="flex items-center justify-between pb-2 border-b border-white/10">
+            <div className="flex items-center gap-1.5">
+              <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
+              <span className="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block" />
+              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block" />
+            </div>
+            <span className="text-[10px] text-amber-300 font-semibold">Socket.io // Leaflet Map Stream</span>
+            <span className="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 text-[9px] font-bold flex items-center gap-1">
+              <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping" />
+              LIVE
+            </span>
+          </div>
+
+          {/* Real-time Map Radar Preview */}
+          <div className="p-3 rounded-xl bg-amber-950/30 border border-amber-500/30 space-y-2 relative overflow-hidden">
+            <div className="flex items-center justify-between text-[10px]">
+              <span className="text-slate-300 flex items-center gap-1">
+                <MapPin className="w-3.5 h-3.5 text-amber-400" />
+                Lat: 18.4621° N, Lon: 83.6624° E
+              </span>
+              <span className="text-emerald-400 font-bold">14ms Ping</span>
+            </div>
+            <div className="h-10 w-full rounded-lg bg-black/40 border border-white/10 flex items-center justify-center relative">
+              <div className="w-3 h-3 rounded-full bg-amber-400 shadow-[0_0_12px_#f59e0b] animate-pulse" />
+              <span className="text-[9px] text-slate-400 ml-2">Device #1 Active (Broadcasting via WebSockets)</span>
+            </div>
+          </div>
+
+          <div className="flex items-center justify-between text-[10px] text-slate-300 pt-2 border-t border-white/10">
+            <span className="text-amber-300 font-semibold">Node.js + Socket.io Server</span>
+            <span className="text-emerald-400">Continuous GPS Stream</span>
+          </div>
+        </div>
+      );
+    }
+
+    if (project.id === 'medical-plant-detection') {
+      return (
+        <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#07130f] border border-emerald-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-emerald-400 transition-colors text-left">
+          <div className="flex items-center justify-between pb-2 border-b border-white/10">
+            <div className="flex items-center gap-1.5">
+              <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
+              <span className="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block" />
+              <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block" />
+            </div>
+            <span className="text-[10px] text-emerald-300 font-semibold">leaf_classifier // cnn_model.h5</span>
+            <span className="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[9px] font-bold">INFERENCE READY</span>
+          </div>
+
+          {/* CNN Scanner Card */}
+          <div className="p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/30 space-y-1.5">
+            <div className="flex items-center justify-between text-emerald-300 font-bold text-xs">
+              <span className="flex items-center gap-1.5">
+                <Leaf className="w-3.5 h-3.5 text-emerald-400" />
+                Plant Disease Detection
+              </span>
+              <span className="text-emerald-400 text-[10px]">96.8% Accuracy</span>
+            </div>
+            <p className="text-[10px] text-slate-200 font-sans leading-relaxed">
+              OpenCV leaf contour extraction, normalization, and CNN multi-class disease diagnosis.
+            </p>
+          </div>
+
+          <div className="flex items-center justify-between text-[10px] text-slate-300 pt-2 border-t border-white/10">
+            <span className="text-emerald-300">TensorFlow / Keras CNN</span>
+            <span className="text-cyan-300">Data Augmentation</span>
+          </div>
+        </div>
+      );
+    }
+
     // AyurSathi AI
     return (
       <div className="w-full h-56 sm:h-64 rounded-2xl bg-slate-900 dark:bg-[#061014] border border-cyan-500/30 p-4 font-mono text-[11px] flex flex-col justify-between overflow-hidden shadow-inner relative group-hover:border-cyan-400 transition-colors text-left">
-        {/* Top Window Bar */}
         <div className="flex items-center justify-between pb-2 border-b border-white/10">
           <div className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block" />
@@ -127,7 +195,6 @@ export const Projects: React.FC = () => {
           <span className="px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-300 text-[9px] font-bold">ACTIVE</span>
         </div>
 
-        {/* Suggestion Card */}
         <div className="p-3 rounded-xl bg-cyan-950/50 border border-cyan-500/40 space-y-1.5">
           <div className="flex items-center justify-between text-cyan-300 font-bold text-xs">
             <span>Contextual Wellness Plan</span>
@@ -138,7 +205,6 @@ export const Projects: React.FC = () => {
           </p>
         </div>
 
-        {/* Bottom Features */}
         <div className="flex items-center justify-between text-[10px] text-slate-300 pt-2 border-t border-white/10">
           <span className="text-emerald-400">Personalized Diet Vectors</span>
           <span className="text-cyan-300">Responsive React UI</span>
@@ -163,12 +229,12 @@ export const Projects: React.FC = () => {
             Featured Engineering Projects.
           </h2>
           <p className="max-w-2xl text-slate-600 dark:text-slate-300 text-sm sm:text-base">
-            Architected and delivered end-to-end applications demonstrating AI-powered semantic search, asynchronous distributed queues, and intelligent user experiences.
+            Architected and delivered end-to-end applications demonstrating AI-powered semantic search, asynchronous distributed queues, computer vision, and real-time WebSocket systems.
           </p>
         </div>
 
         {/* Project Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, idx) => (
             <div
               key={project.id}
@@ -183,10 +249,23 @@ export const Projects: React.FC = () => {
                   </span>
                 </div>
 
-                {/* Duration */}
-                <div className="flex items-center gap-2 text-xs font-mono text-slate-500 dark:text-slate-400 mb-2">
-                  <Calendar className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
-                  <span>{project.duration}</span>
+                {/* Duration & Status Badge */}
+                <div className="flex items-center justify-between gap-2 text-xs font-mono text-slate-500 dark:text-slate-400 mb-2">
+                  <div className="flex items-center gap-1.5">
+                    <Calendar className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+                    <span>{project.duration}</span>
+                  </div>
+                  {project.statusBadge && (
+                    <span
+                      className={`px-2 py-0.5 rounded text-[10px] font-bold ${
+                        project.inProgress
+                          ? 'bg-amber-100 dark:bg-amber-500/20 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-500/30'
+                          : 'bg-emerald-100 dark:bg-emerald-500/20 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-500/30'
+                      }`}
+                    >
+                      {project.statusBadge}
+                    </span>
+                  )}
                 </div>
 
                 {/* Project Title */}
@@ -230,7 +309,7 @@ export const Projects: React.FC = () => {
                     className="inline-flex items-center justify-center gap-1.5 py-2 rounded-xl text-xs font-semibold text-slate-800 dark:text-slate-200 bg-slate-100 hover:bg-slate-200 dark:bg-white/5 dark:hover:bg-white/10 border border-slate-200 dark:border-white/10 transition-all"
                   >
                     <ExternalLink className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
-                    <span>Live Demo</span>
+                    <span>{project.inProgress ? 'GitHub (In Dev)' : 'Live Demo'}</span>
                   </a>
 
                   <a
