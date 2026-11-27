@@ -51,7 +51,7 @@ export const Navbar: React.FC = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         scrolled
-          ? 'py-3 bg-[#090b14]/80 dark:bg-[#090b14]/85 light:bg-white/85 backdrop-blur-xl border-b border-white/10 dark:border-white/10 light:border-slate-200/80 shadow-lg shadow-black/10'
+          ? 'py-3 bg-white/85 dark:bg-[#090b14]/85 backdrop-blur-xl border-b border-slate-200/90 dark:border-white/10 shadow-lg shadow-slate-900/5 dark:shadow-black/20'
           : 'py-5 bg-transparent'
       }`}
     >
@@ -66,15 +66,15 @@ export const Navbar: React.FC = () => {
             }}
             className="flex items-center gap-3 group"
           >
-            <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white font-heading font-extrabold text-lg shadow-[0_0_15px_rgba(59,130,246,0.5)] group-hover:scale-105 transition-transform duration-300">
+            <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white font-heading font-extrabold text-lg shadow-[0_0_15px_rgba(59,130,246,0.4)] group-hover:scale-105 transition-transform duration-300">
               AM
-              <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-emerald-400 border-2 border-[#090b14] animate-pulse" />
+              <span className="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full bg-emerald-500 border-2 border-white dark:border-[#090b14] animate-pulse" />
             </div>
             <div className="flex flex-col text-left">
-              <span className="font-heading font-bold text-sm tracking-tight text-white light:text-slate-900 group-hover:text-blue-400 transition-colors">
+              <span className="font-heading font-bold text-sm tracking-tight text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
                 {PORTFOLIO_DATA.personal.name}
               </span>
-              <span className="font-mono text-[10px] text-blue-400/90 light:text-blue-600 tracking-wide flex items-center gap-1">
+              <span className="font-mono text-[10px] text-blue-600 dark:text-blue-400 font-medium tracking-wide flex items-center gap-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 inline-block animate-ping" />
                 AI & Backend
               </span>
@@ -82,7 +82,7 @@ export const Navbar: React.FC = () => {
           </a>
 
           {/* Desktop Nav Items */}
-          <nav className="hidden lg:flex items-center gap-1 p-1.5 rounded-full bg-slate-900/60 light:bg-slate-100/80 border border-white/10 light:border-slate-300/80 backdrop-blur-md">
+          <nav className="hidden lg:flex items-center gap-1 p-1.5 rounded-full bg-white/80 dark:bg-slate-900/60 border border-slate-200/90 dark:border-white/10 backdrop-blur-md shadow-sm">
             {navLinks.map((link) => {
               const isActive = activeSection === link.href.replace('#', '');
               return (
@@ -93,10 +93,10 @@ export const Navbar: React.FC = () => {
                     e.preventDefault();
                     scrollTo(link.href);
                   }}
-                  className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition-all duration-200 ${
+                  className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 ${
                     isActive
-                      ? 'bg-blue-600 text-white shadow-[0_0_12px_rgba(59,130,246,0.5)]'
-                      : 'text-slate-300 light:text-slate-700 hover:text-white light:hover:text-black hover:bg-white/5 light:hover:bg-black/5'
+                      ? 'bg-blue-600 text-white shadow-[0_0_12px_rgba(37,99,235,0.4)]'
+                      : 'text-slate-600 hover:text-slate-950 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-white/5'
                   }`}
                 >
                   {link.label}
@@ -112,7 +112,7 @@ export const Navbar: React.FC = () => {
             <a
               href={PORTFOLIO_DATA.personal.resumeUrl}
               download={PORTFOLIO_DATA.personal.resumeFilename}
-              className="group relative inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 border border-blue-400/30 shadow-[0_0_20px_rgba(59,130,246,0.3)] hover:shadow-[0_0_25px_rgba(59,130,246,0.5)] transition-all duration-300 hover:scale-105 active:scale-95"
+              className="group relative inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 border border-blue-400/30 shadow-[0_0_20px_rgba(37,99,235,0.3)] transition-all duration-300 hover:scale-105 active:scale-95"
             >
               <Download className="w-3.5 h-3.5 transition-transform group-hover:-translate-y-0.5" />
               <span>Resume</span>
@@ -124,7 +124,7 @@ export const Navbar: React.FC = () => {
             <ThemeToggle />
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-xl glass-pill text-slate-200 light:text-slate-800 hover:text-blue-400"
+              className="p-2 rounded-xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-800 dark:text-slate-200 hover:text-blue-600"
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -135,7 +135,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden fixed inset-x-0 top-[65px] bg-[#090b14]/95 light:bg-white/95 backdrop-blur-2xl border-b border-white/10 light:border-slate-200 px-6 py-6 shadow-2xl transition-all duration-300">
+        <div className="lg:hidden fixed inset-x-0 top-[65px] bg-white/95 dark:bg-[#090b14]/95 backdrop-blur-2xl border-b border-slate-200 dark:border-white/10 px-6 py-6 shadow-2xl transition-all duration-300">
           <div className="flex flex-col space-y-3">
             {navLinks.map((link) => {
               const isActive = activeSection === link.href.replace('#', '');
@@ -147,10 +147,10 @@ export const Navbar: React.FC = () => {
                     e.preventDefault();
                     scrollTo(link.href);
                   }}
-                  className={`px-4 py-2.5 rounded-xl text-sm font-medium transition-colors ${
+                  className={`px-4 py-2.5 rounded-xl text-sm font-semibold transition-colors ${
                     isActive
-                      ? 'bg-blue-600/20 text-blue-400 border border-blue-500/30'
-                      : 'text-slate-300 light:text-slate-700 hover:bg-white/5 light:hover:bg-slate-100'
+                      ? 'bg-blue-50 dark:bg-blue-600/20 text-blue-700 dark:text-blue-400 border border-blue-200 dark:border-blue-500/30'
+                      : 'text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/5'
                   }`}
                 >
                   {link.label}
@@ -158,7 +158,7 @@ export const Navbar: React.FC = () => {
               );
             })}
 
-            <div className="pt-3 border-t border-white/10 light:border-slate-200 flex flex-col gap-2">
+            <div className="pt-3 border-t border-slate-200 dark:border-white/10 flex flex-col gap-2">
               <a
                 href={PORTFOLIO_DATA.personal.resumeUrl}
                 download={PORTFOLIO_DATA.personal.resumeFilename}

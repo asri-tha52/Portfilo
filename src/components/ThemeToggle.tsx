@@ -35,7 +35,7 @@ export const ThemeToggle: React.FC = () => {
   return (
     <button
       onClick={toggleTheme}
-      className="relative p-2.5 rounded-xl glass-pill transition-all duration-300 hover:scale-105 hover:border-blue-500/50 text-slate-300 hover:text-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-500/40"
+      className="relative p-2.5 rounded-xl bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 transition-all duration-300 hover:scale-105 hover:border-blue-500 text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-500/40 shadow-sm cursor-pointer"
       aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
       title={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
     >
@@ -43,7 +43,7 @@ export const ThemeToggle: React.FC = () => {
         {isDark ? (
           <Sun className="w-5 h-5 text-amber-400 transition-transform duration-300 rotate-0 hover:rotate-45" />
         ) : (
-          <Moon className="w-5 h-5 text-blue-600 transition-transform duration-300 -rotate-12 hover:rotate-0" />
+          <Moon className="w-5 h-5 text-indigo-600 transition-transform duration-300 -rotate-12 hover:rotate-0" />
         )}
       </div>
     </button>

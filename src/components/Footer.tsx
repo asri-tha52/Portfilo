@@ -36,45 +36,45 @@ export const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="relative pt-16 pb-12 bg-[#060810] dark:bg-[#060810] light:bg-slate-100 border-t border-white/10 light:border-slate-300 text-slate-300 light:text-slate-600 transition-colors">
+    <footer className="relative pt-16 pb-12 bg-slate-100 dark:bg-[#060810] border-t border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300 transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10 light:border-slate-300">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-200 dark:border-white/10">
           {/* Identity Column */}
           <div className="md:col-span-6 space-y-4 text-left">
             <div className="flex items-center gap-3">
-              <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white font-heading font-extrabold text-lg shadow-[0_0_15px_rgba(59,130,246,0.5)]">
+              <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white font-heading font-extrabold text-lg shadow-[0_0_15px_rgba(59,130,246,0.4)]">
                 AM
               </div>
               <div>
-                <h3 className="font-heading font-extrabold text-lg tracking-wider text-white light:text-slate-900">
+                <h3 className="font-heading font-extrabold text-lg tracking-wider text-slate-900 dark:text-white">
                   {personal.name.toUpperCase()}
                 </h3>
-                <p className="font-mono text-xs text-blue-400 light:text-blue-600">
+                <p className="font-mono text-xs font-semibold text-blue-600 dark:text-blue-400">
                   {personal.title}
                 </p>
               </div>
             </div>
 
-            <p className="text-sm italic text-slate-400 light:text-slate-600 max-w-md">
+            <p className="text-sm italic text-slate-600 dark:text-slate-400 max-w-md">
               "{personal.headline}"
             </p>
 
-            <p className="text-xs text-slate-400 light:text-slate-500 max-w-sm">
+            <p className="text-xs text-slate-500 dark:text-slate-400 max-w-sm leading-relaxed">
               Computer Science undergraduate at GMR Institute of Technology specializing in high-performance backends, Generative AI, RAG architectures, and scalable services.
             </p>
           </div>
 
           {/* Quick Links Column */}
           <div className="md:col-span-3 text-left">
-            <h4 className="font-mono text-xs uppercase text-white light:text-slate-900 font-bold mb-4 tracking-wider">
+            <h4 className="font-mono text-xs uppercase text-slate-900 dark:text-white font-bold mb-4 tracking-wider">
               Navigation
             </h4>
-            <div className="grid grid-cols-2 gap-2 text-xs">
+            <div className="grid grid-cols-2 gap-2 text-xs font-medium">
               {navLinks.map((link) => (
                 <a
                   key={link.label}
                   href={link.href}
-                  className="hover:text-blue-400 light:hover:text-blue-600 transition-colors py-1"
+                  className="text-slate-600 hover:text-blue-600 dark:text-slate-400 dark:hover:text-blue-400 transition-colors py-1"
                 >
                   {link.label}
                 </a>
@@ -84,7 +84,7 @@ export const Footer: React.FC = () => {
 
           {/* Connect Column */}
           <div className="md:col-span-3 text-left">
-            <h4 className="font-mono text-xs uppercase text-white light:text-slate-900 font-bold mb-4 tracking-wider">
+            <h4 className="font-mono text-xs uppercase text-slate-900 dark:text-white font-bold mb-4 tracking-wider">
               Connect With Me
             </h4>
             <div className="flex flex-col space-y-2.5 text-xs font-mono">
@@ -92,43 +92,43 @@ export const Footer: React.FC = () => {
                 href={socials.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-blue-400 transition-colors"
+                className="flex items-center gap-2 text-slate-600 hover:text-slate-950 dark:text-slate-400 dark:hover:text-blue-400 transition-colors"
               >
-                <GithubIcon className="w-4 h-4 text-slate-400" />
+                <GithubIcon className="w-4 h-4 text-slate-500 dark:text-slate-400" />
                 <span>GitHub (asri-tha52)</span>
               </a>
               <a
                 href={socials.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-blue-400 transition-colors"
+                className="flex items-center gap-2 text-slate-600 hover:text-blue-600 dark:text-slate-400 dark:hover:text-blue-400 transition-colors"
               >
-                <LinkedinIcon className="w-4 h-4 text-blue-400" />
+                <LinkedinIcon className="w-4 h-4 text-blue-600 dark:text-blue-400" />
                 <span>LinkedIn</span>
               </a>
               <a
                 href={socials.leetcode}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-amber-400 transition-colors"
+                className="flex items-center gap-2 text-slate-600 hover:text-amber-600 dark:text-slate-400 dark:hover:text-amber-400 transition-colors"
               >
-                <LeetCodeIcon className="w-4 h-4 text-amber-400" />
+                <LeetCodeIcon className="w-4 h-4 text-amber-600 dark:text-amber-400" />
                 <span>LeetCode (asritha_16)</span>
               </a>
               <a
                 href={socials.codechef}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-orange-400 transition-colors"
+                className="flex items-center gap-2 text-slate-600 hover:text-orange-600 dark:text-slate-400 dark:hover:text-orange-400 transition-colors"
               >
-                <CodeChefIcon className="w-4 h-4 text-orange-400" />
+                <CodeChefIcon className="w-4 h-4 text-orange-600 dark:text-orange-400" />
                 <span>CodeChef (cs23341a05g6)</span>
               </a>
               <a
                 href={`mailto:${personal.email}`}
-                className="flex items-center gap-2 hover:text-emerald-400 transition-colors"
+                className="flex items-center gap-2 text-slate-600 hover:text-emerald-600 dark:text-slate-400 dark:hover:text-emerald-400 transition-colors"
               >
-                <Mail className="w-4 h-4 text-emerald-400" />
+                <Mail className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
                 <span>{personal.email}</span>
               </a>
             </div>
@@ -136,11 +136,11 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400 light:text-slate-500">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500 dark:text-slate-400">
           <div>
             © {currentYear} {personal.name}. All rights reserved.
           </div>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 font-medium">
             <span>Built with React, TypeScript, Three.js & Tailwind</span>
           </div>
         </div>

@@ -17,7 +17,7 @@ export const App: React.FC = () => {
   const [loading, setLoading] = useState<boolean>(true);
 
   return (
-    <div className="relative min-h-screen bg-[#090b14] light:bg-[#f8fafc] text-slate-100 light:text-slate-900 transition-colors duration-300 selection:bg-blue-600/30 selection:text-blue-300">
+    <div className="relative min-h-screen bg-slate-50 dark:bg-[#090b14] text-slate-900 dark:text-slate-100 transition-colors duration-300 selection:bg-blue-500/20 selection:text-blue-700 dark:selection:bg-blue-600/30 dark:selection:text-blue-300">
       {/* Initial cybernetic loading screen */}
       {loading && <LoadingScreen onComplete={() => setLoading(false)} />}
 

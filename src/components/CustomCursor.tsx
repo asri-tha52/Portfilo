@@ -8,7 +8,6 @@ export const CustomCursor: React.FC = () => {
   const [isClicking, setIsClicking] = useState(false);
 
   useEffect(() => {
-    // Only enable custom cursor on non-touch screens with mouse
     const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
     if (isTouch) return;
 
@@ -60,6 +59,8 @@ export const CustomCursor: React.FC = () => {
 
   if (!isVisible) return null;
 
+  const isDark = typeof document !== 'undefined' && document.documentElement.classList.contains('dark');
+
   return (
     <>
       {/* Central precision dot */}
@@ -69,7 +70,7 @@ export const CustomCursor: React.FC = () => {
           transform: `translate3d(${pos.x}px, ${pos.y}px, 0) scale(${isClicking ? 0.7 : 1})`,
           width: '6px',
           height: '6px',
-          backgroundColor: '#60a5fa',
+          backgroundColor: isDark ? '#60a5fa' : '#2563eb',
         }}
       />
       {/* Outer fluid halo */}
@@ -81,8 +82,18 @@ export const CustomCursor: React.FC = () => {
           })`,
           width: '32px',
           height: '32px',
-          borderColor: isHovered ? 'rgba(96, 165, 250, 0.8)' : 'rgba(139, 92, 246, 0.4)',
-          backgroundColor: isHovered ? 'rgba(96, 165, 250, 0.12)' : 'transparent',
+          borderColor: isHovered
+            ? isDark
+              ? 'rgba(96, 165, 250, 0.8)'
+              : 'rgba(37, 99, 235, 0.8)'
+            : isDark
+            ? 'rgba(139, 92, 246, 0.4)'
+            : 'rgba(37, 99, 235, 0.35)',
+          backgroundColor: isHovered
+            ? isDark
+              ? 'rgba(96, 165, 250, 0.12)'
+              : 'rgba(37, 99, 235, 0.1)'
+            : 'transparent',
           backdropFilter: isHovered ? 'blur(1px)' : 'none',
         }}
       />
